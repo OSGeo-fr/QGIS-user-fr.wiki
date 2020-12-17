@@ -9,7 +9,7 @@ Participants :
 
 * Cellou Diallo  - dev Web / géomaticien - contrib OSM Montpellier
   
-* Marjorie FANGAIN (Keolys)
+* Marjorie FANGAIN (Keolis)
  
 * Quentin Patternoster- Fractale
  
@@ -59,7 +59,7 @@ Les facteurs limitants :
 
 # Propositions 
 
-- ajouter une journée de code sprint aux journées QGIS FR
+- ajouter une journée de code sprint / community sprint aux journées QGIS FR
  
 - recentraliser les canaux de communication QGIS (trop de dispersion coté canaux de messagerie) 
 
